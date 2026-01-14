@@ -83,9 +83,11 @@ export default function Home() {
         <div className="absolute inset-0 z-0 bg-slate-900">
              {/* Corporate Architecture Image */}
              <motion.div 
-                style={{ y }}
                 className="w-full h-full opacity-30 bg-cover bg-center"
-                style={{ backgroundImage: "url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80')" }}
+                style={{ 
+                    y, // Parallax effect
+                    backgroundImage: "url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80')" 
+                }}
              />
         </div>
         
@@ -140,7 +142,7 @@ export default function Home() {
                     With over 10 years of high-level legal experience, Mbuthia Njoroge brings a unique "insider" perspective to commercial law.
                 </p>
                 <p className="text-slate-600 leading-relaxed mb-8">
-                    Prior to establishing the firm, he served as <strong>Legal Counsel at KCB Bank Group</strong> for nearly a decade[cite: 10], where he structured complex credit transactions and managed securities perfection. His background also includes tenure at top-tier firms <em>Raffman Dhanji Elms & Virdee</em>  and <em>Taibjee & Bhalla Advocates</em>[cite: 30].
+                    Prior to establishing the firm, he served as <strong>Legal Counsel at KCB Bank Group</strong> for nearly a decade, where he structured complex credit transactions and managed securities perfection. His background also includes tenure at top-tier firms <em>Raffman Dhanji Elms & Virdee</em> and <em>Taibjee & Bhalla Advocates</em>.
                 </p>
                 
                 <div className="grid grid-cols-2 gap-6 border-t border-slate-200 pt-8">

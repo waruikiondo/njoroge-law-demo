@@ -133,7 +133,7 @@ export default function Home() {
                 */}
                 <div className="bg-slate-200 w-full h-[400px] md:h-[500px] flex items-center justify-center relative z-10 overflow-hidden shadow-lg rounded-sm">
                     <img 
-                      src="/mbuthia.jpeg" 
+                      src="/mbuthia.png" 
                       className="object-cover object-top w-full h-full grayscale hover:grayscale-0 transition-all duration-500" 
                       alt="Mbuthia Njoroge - Managing Partner" 
                     />

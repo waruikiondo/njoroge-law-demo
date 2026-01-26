@@ -126,10 +126,16 @@ export default function Home() {
           <div className="flex flex-col md:flex-row gap-16 items-center">
             <div className="md:w-1/2 relative">
                 <div className="absolute -top-4 -left-4 w-24 h-24 bg-blue-50 z-0"></div>
-                {/* Generic Professional Silhouette/Abstract since we don't have his photo */}
+                
+                {/* --- IMAGE UPDATED HERE --- */}
                 <div className="bg-slate-200 w-full h-[500px] flex items-center justify-center relative z-10 overflow-hidden">
-                    <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" className="object-cover w-full h-full grayscale hover:grayscale-0 transition-all duration-500" alt="Managing Partner" />
+                    <img 
+                      src="/mbuthia.png" 
+                      className="object-cover w-full h-full grayscale hover:grayscale-0 transition-all duration-500" 
+                      alt="Mbuthia Njoroge - Managing Partner" 
+                    />
                 </div>
+                
                 <div className="absolute -bottom-6 -right-6 bg-blue-900 text-white p-8 z-20 max-w-xs shadow-xl">
                     <p className="font-serif text-xl italic">"We approach legal risk mitigation with the precision of a financial institution."</p>
                 </div>

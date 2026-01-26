@@ -127,17 +127,20 @@ export default function Home() {
             <div className="md:w-1/2 relative">
                 <div className="absolute -top-4 -left-4 w-24 h-24 bg-blue-50 z-0"></div>
                 
-                {/* --- IMAGE UPDATED HERE --- */}
-                <div className="bg-slate-200 w-full h-[500px] flex items-center justify-center relative z-10 overflow-hidden">
+                {/* --- IMAGE FIX --- 
+                    1. h-[400px] on mobile to prevent extreme zooming, h-[500px] on desktop.
+                    2. object-top to force the face to be visible.
+                */}
+                <div className="bg-slate-200 w-full h-[400px] md:h-[500px] flex items-center justify-center relative z-10 overflow-hidden shadow-lg rounded-sm">
                     <img 
-                      src="/mbuthia.png" 
-                      className="object-cover w-full h-full grayscale hover:grayscale-0 transition-all duration-500" 
+                      src="/mbuthia.jpeg" 
+                      className="object-cover object-top w-full h-full grayscale hover:grayscale-0 transition-all duration-500" 
                       alt="Mbuthia Njoroge - Managing Partner" 
                     />
                 </div>
                 
-                <div className="absolute -bottom-6 -right-6 bg-blue-900 text-white p-8 z-20 max-w-xs shadow-xl">
-                    <p className="font-serif text-xl italic">"We approach legal risk mitigation with the precision of a financial institution."</p>
+                <div className="absolute -bottom-6 -right-6 md:-right-6 right-4 bg-blue-900 text-white p-6 md:p-8 z-20 max-w-xs shadow-xl">
+                    <p className="font-serif text-lg md:text-xl italic">"We approach legal risk mitigation with the precision of a financial institution."</p>
                 </div>
             </div>
             
